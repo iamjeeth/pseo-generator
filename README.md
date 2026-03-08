@@ -2,22 +2,25 @@
 
 Generate 50+ programmatic SEO page ideas for your product. Enter your product details, get a downloadable Excel spreadsheet with page titles, URL slugs, target keywords, and priority rankings.
 
-## Deploy to Railway (Recommended — 2 minutes)
+## One-Click Deploy
 
-1. Push this folder to a GitHub repo (public or private)
-2. Go to [railway.app](https://railway.app), sign in with GitHub
-3. Click "New Project" → "Deploy from GitHub Repo" → select this repo
-4. Add environment variable: `ANTHROPIC_API_KEY` = your API key
-5. Done — Railway gives you a public URL
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template?referralCode=pseo)
 
-## Deploy to Render (Alternative — also free tier)
+OR deploy manually:
 
+### Railway (Recommended)
+1. Create a new GitHub repo and push this code
+2. Go to [railway.app](https://railway.app) → sign in with GitHub
+3. "New Project" → "Deploy from GitHub Repo" → select this repo
+4. Add variable: `ANTHROPIC_API_KEY` = your key
+5. Done — you get a public URL
+
+### Render (Alternative)
 1. Push to GitHub
-2. Go to [render.com](https://render.com), connect GitHub
-3. Create a "Web Service", select this repo
-4. Set environment variable: `ANTHROPIC_API_KEY`
-5. Build command: `npm install`
-6. Start command: `npm start`
+2. Go to [render.com](https://render.com) → connect GitHub
+3. "New Web Service" → select this repo
+4. Add variable: `ANTHROPIC_API_KEY`
+5. It auto-detects build/start commands from `render.yaml`
 
 ## Run Locally
 
