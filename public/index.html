@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>pSEO Idea Generator — Free Tool for Founders</title>
+  <meta name="description" content="Generate 50+ programmatic SEO page ideas for your product in seconds. Get a downloadable Excel spreadsheet with page titles, URL slugs, target keywords, and priority rankings.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #0a0a0f;
+      --surface: #12121a;
+      --surface-hover: #1a1a28;
+      --border: #2a2a3a;
+      --text: #e4e4e7;
+      --text-muted: #71717a;
+      --accent: #8b5cf6;
+      --accent-hover: #7c3aed;
+      --accent-glow: rgba(139, 92, 246, 0.15);
+      --green: #22c55e;
+      --red: #ef4444;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container { max-width: 640px; margin: 0 auto; padding: 60px 20px 40px; }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-glow);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 .gradient {
+      background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 17px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      max-width: 500px;
+    }
+
+    .form-group { margin-bottom: 20px; }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    label .optional {
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      color: var(--text);
+      font-size: 15px;
+      font-family: inherit;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-glow);
+    }
+
+    input::placeholder, textarea::placeholder { color: var(--text-muted); }
+
+    textarea { resize: vertical; min-height: 100px; }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 8px;
+    }
+
+    .btn:hover { background: var(--accent-hover); }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+    .btn-loading {
+      position: relative;
+      color: transparent;
+    }
+
+    .btn-loading::after {
+      content: '';
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      top: 50%;
+      left: 50%;
+      margin: -11px 0 0 -11px;
+      border: 3px solid rgba(255,255,255,0.3);
+      border-top-color: white;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .status {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      display: none;
+    }
+
+    .status.loading {
+      display: block;
+      background: var(--accent-glow);
+      color: var(--accent);
+      border: 1px solid rgba(139, 92, 246, 0.2);
+    }
+
+    .status.success {
+      display: block;
+      background: rgba(34, 197, 94, 0.1);
+      color: var(--green);
+      border: 1px solid rgba(34, 197, 94, 0.2);
+    }
+
+    .status.error {
+      display: block;
+      background: rgba(239, 68, 68, 0.1);
+      color: var(--red);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+    }
+
+    .features {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .features h3 {
+      font-size: 14px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .feature-title {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .feature-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .cta-box {
+      display: none;
+      margin-top: 32px;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.1));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 12px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .cta-box.visible { display: block; }
+
+    .cta-box h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .cta-box p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .cta-link {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--accent);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s;
+    }
+
+    .cta-link:hover { background: var(--accent-hover); }
+
+    .footer {
+      margin-top: 48px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer a { color: var(--accent); text-decoration: none; }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 28px; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .container { padding: 40px 16px 30px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Free Tool</div>
+    <h1>Generate <span class="gradient">pSEO Ideas</span> for Your Product</h1>
+    <p class="subtitle">Describe your product. Get 50+ page ideas with titles, URL slugs, target keywords, and priority rankings — delivered as a ready-to-use Excel spreadsheet.</p>
+
+    <form id="form">
+      <div class="form-group">
+        <label>Work Email</label>
+        <input type="email" id="email" placeholder="you@company.com" required>
+      </div>
+
+      <div class="form-group">
+        <label>Product Name</label>
+        <input type="text" id="productName" placeholder="e.g. DisplayBuddy" required>
+      </div>
+
+      <div class="form-group">
+        <label>Website URL <span class="optional">(optional)</span></label>
+        <input type="url" id="productUrl" placeholder="https://yourproduct.com">
+      </div>
+
+      <div class="form-group">
+        <label>What does your product do?</label>
+        <textarea id="description" placeholder="e.g. DisplayBuddy lets you control external monitor brightness, contrast, and volume from your Mac menu bar — no need to touch the physical buttons on your monitor." required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Known Competitors <span class="optional">(optional — comma-separated)</span></label>
+        <input type="text" id="competitors" placeholder="e.g. Lunar, MonitorControl, BetterDisplay">
+      </div>
+
+      <button type="submit" class="btn" id="submitBtn">Generate pSEO Ideas →</button>
+    </form>
+
+    <div class="status" id="status"></div>
+
+    <div class="cta-box" id="ctaBox">
+      <h3>Need help implementing these pages?</h3>
+      <p>I've helped SaaS founders build pSEO systems that generate thousands of organic visitors per month. Book a free 15-min call to discuss your strategy.</p>
+      <a href="https://topmate.io/iojeet" target="_blank" class="cta-link">Book a Free Call →</a>
+    </div>
+
+    <div class="features">
+      <h3>What you'll get</h3>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="feature-title">6 Page Categories</div>
+          <div class="feature-desc">Comparison, alternative, use case, feature, integration, and long-tail pages</div>
+        </div>
+        <div class="feature">
+          <div class="feature-title">50+ Page Ideas</div>
+          <div class="feature-desc">Each with title, URL slug, target keyword, and content angle</div>
+        </div>
+        <div class="feature">
+          <div class="feature-title">Priority Rankings</div>
+          <div class="feature-desc">High, medium, low priority based on search volume and conversion intent</div>
+        </div>
+        <div class="feature">
+          <div class="feature-title">Excel Spreadsheet</div>
+          <div class="feature-desc">Filterable, sortable, with a status tracker — ready to use as your content roadmap</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      Built by <a href="https://twitter.com/iojeet" target="_blank">@iojeet</a>
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('form');
+    const btn = document.getElementById('submitBtn');
+    const status = document.getElementById('status');
+
+    function showStatus(msg, type) {
+      status.textContent = msg;
+      status.className = 'status ' + type;
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      btn.disabled = true;
+      btn.classList.add('btn-loading');
+      btn.textContent = '';
+      showStatus('Generating your pSEO ideas... This takes about 15 seconds.', 'loading');
+
+      try {
+        const res = await fetch('/api/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: document.getElementById('email').value,
+            productName: document.getElementById('productName').value,
+            productUrl: document.getElementById('productUrl').value,
+            description: document.getElementById('description').value,
+            competitors: document.getElementById('competitors').value,
+          }),
+        });
+
+        if (!res.ok) {
+          const err = await res.json();
+          throw new Error(err.error || 'Something went wrong');
+        }
+
+        const blob = await res.blob();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = document.getElementById('productName').value.replace(/[^a-zA-Z0-9]/g, '-') + '-pseo-ideas.xlsx';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+
+        showStatus('Your Excel file is downloading. Check your Downloads folder.', 'success');
+        document.getElementById('ctaBox').classList.add('visible');
+      } catch (err) {
+        showStatus(err.message, 'error');
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('btn-loading');
+        btn.textContent = 'Generate pSEO Ideas →';
+      }
+    });
+  </script>
+</body>
+</html>
