@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The 28-Day SaaS SEO Sprint &middot; $1,499 | Jeet (@iojeet)</title>
+  <meta name="description" content="You can do SEO with AI. You still need the map. A 28-day done-with-you SEO and AEO sprint for SaaS founders: I build your entire foundation in 2 weeks (audits, keyword strategy, content clusters, a money page rebuilt from scratch, my content systems), then run 6 live calls implementing it with your team. $1,499.">
+  <link rel="canonical" href="https://iojeet.com/sprint">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The 28-Day SaaS SEO Sprint · $1,499">
+  <meta property="og:description" content="AI can do your SEO. It can't give you the roadmap. I build your SaaS's SEO and AEO foundation in 2 weeks, then run 6 calls to ship it with your team.">
+  <meta property="og:url" content="https://iojeet.com/sprint">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@iojeet">
+  <meta name="twitter:title" content="The 28-Day SaaS SEO Sprint · $1,499">
+  <meta name="twitter:description" content="Built erase.bg from 0 to 2.2M visitors. Did SEO for adidas. Now I build the foundation under your SaaS in 28 days.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Eat your own dog food: structured data so Google + AI engines understand the offer and the operator -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "The 28-Day SaaS SEO Sprint",
+    "serviceType": "SEO and AEO foundation sprint for SaaS",
+    "provider": {
+      "@type": "Person",
+      "name": "Jeet Bhanushali",
+      "jobTitle": "SEO Specialist",
+      "url": "https://iojeet.com",
+      "sameAs": [
+        "https://twitter.com/iojeet",
+        "https://instagram.com/iojeet",
+        "https://www.linkedin.com/in/iojeet/",
+        "https://jeetb.super.site/"
+      ],
+      "alumniOf": "adidas",
+      "knowsAbout": ["SEO", "Answer Engine Optimization", "Programmatic SEO", "Technical SEO", "Content Strategy"]
+    },
+    "description": "A 28-day done-with-you sprint that builds the SEO and AEO foundation under a SaaS product: SEO audit, AEO audit, keyword strategy, competitor gap analysis, content cluster mindmap, one money page rebuilt from scratch, internal linking and schema blueprint, 10+ directory and launch-platform listings, content research and writing systems, a 90-day roadmap, and 6 live implementation calls.",
+    "offers": {
+      "@type": "Offer",
+      "price": "1499.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/LimitedAvailability"
+    }
+  }
+  </script>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #0a0a0f;
+      --surface: #12121a;
+      --surface-hover: #1a1a28;
+      --border: #2a2a3a;
+      --text: #e4e4e7;
+      --text-muted: #71717a;
+      --accent: #8b5cf6;
+      --accent-hover: #7c3aed;
+      --accent-glow: rgba(139, 92, 246, 0.15);
+      --cyan: #06b6d4;
+      --green: #22c55e;
+      --red: #ef4444;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    .container { max-width: 660px; margin: 0 auto; padding: 72px 20px 80px; }
+
+    /* ── HERO ── */
+    .badge {
+      display: inline-block;
+      background: var(--accent-glow);
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 100px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 48px;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin-bottom: 20px;
+    }
+
+    h1 .gradient {
+      background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .hero-sub strong { color: var(--text); }
+
+    .cred-strip {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-top: 18px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      line-height: 1.6;
+    }
+
+    .cred-strip strong { color: var(--text); }
+
+    /* ── DIVIDER ── */
+    hr { border: none; border-top: 1px solid var(--border); margin: 40px 0; }
+
+    /* ── SECTION HEADINGS ── */
+    h2 {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+
+    p strong { color: var(--text); }
+
+    /* ── BRUTAL-TRUTH CALLOUT ── */
+    .truth-box {
+      background: rgba(239, 68, 68, 0.05);
+      border: 1px solid rgba(239, 68, 68, 0.2);
+      border-radius: 14px;
+      padding: 24px;
+      margin: 20px 0;
+    }
+    .truth-box p:last-child { margin-bottom: 0; }
+    .truth-box strong { color: var(--text); }
+
+    /* ── AEO CALLOUT ── */
+    .aeo-note {
+      margin: 22px 0;
+      font-size: 15px;
+      color: var(--text-muted);
+      padding: 16px 18px;
+      border-left: 3px solid var(--cyan);
+      background: rgba(6, 182, 212, 0.07);
+      border-radius: 0 8px 8px 0;
+      line-height: 1.65;
+    }
+    .aeo-note strong { color: var(--text); }
+
+    /* ── CASE STUDY RESULT ── */
+    .result-note {
+      margin: 18px 0 0;
+      font-size: 15px;
+      color: var(--text-muted);
+      padding: 16px 18px;
+      border-left: 3px solid var(--green);
+      background: rgba(34, 197, 94, 0.06);
+      border-radius: 0 8px 8px 0;
+      line-height: 1.65;
+    }
+    .result-note strong { color: var(--text); }
+
+    /* ── CREDIBILITY STATS ── */
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 18px 0 8px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .stat-card .stat-num {
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .stat-card .stat-label { font-size: 13px; color: var(--text-muted); margin-top: 4px; line-height: 1.45; }
+
+    /* ── LOGO WALL ── */
+    .logos-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--text-muted);
+      margin: 22px 0 12px;
+    }
+    .logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 24px;
+    }
+    .logos .logo {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-muted);
+      opacity: 0.7;
+      white-space: nowrap;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .logos .logo:hover { opacity: 1; color: var(--text); }
+
+    /* ── PHASE HEADERS ── */
+    .phase {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 8px 0 6px;
+      flex-wrap: wrap;
+    }
+    .phase-tag {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-glow);
+      padding: 4px 10px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .phase-title { font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--text); }
+    .phase-lead { font-size: 15px; color: var(--text-muted); margin: 4px 0 16px; line-height: 1.65; }
+    .phase-lead strong { color: var(--text); }
+
+    /* ── DELIVERABLE CARDS ── */
+    .deliv {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin: 12px 0;
+    }
+    .deliv-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .deliv-name { font-size: 15px; font-weight: 700; color: var(--text); }
+    .deliv-name .tag {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--cyan);
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      background: rgba(6, 182, 212, 0.06);
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .deliv-price {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .deliv-price b { color: var(--green); font-weight: 700; }
+    .deliv-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    .deliv-desc em { color: var(--text); font-style: normal; font-weight: 600; }
+
+    /* ── CALLS HIGHLIGHT ── */
+    .calls-box {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.06));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 12px 0;
+    }
+    .calls-box .calls-num {
+      font-size: 30px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .calls-box .calls-num span {
+      background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .calls-box p { margin: 8px 0 0; }
+    .calls-box p:first-of-type { margin-top: 4px; }
+
+    /* ── LISTS ── */
+    ul { padding-left: 0; list-style: none; margin: 14px 0; }
+    ul li {
+      font-size: 15px;
+      color: var(--text-muted);
+      padding: 6px 0 6px 24px;
+      position: relative;
+      line-height: 1.6;
+    }
+    ul li::before { content: '•'; position: absolute; left: 8px; color: var(--accent); }
+    ul li strong { color: var(--text); }
+
+    .checklist li { padding-left: 28px; }
+    .checklist li::before { content: '✓'; color: var(--green); font-weight: 700; left: 6px; }
+
+    /* ── VALUE STACK TABLE ── */
+    .stack-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    .stack-table td { padding: 11px 12px; border-bottom: 1px solid var(--border); color: var(--text-muted); }
+    .stack-table td:last-child { text-align: right; color: var(--text); font-weight: 600; white-space: nowrap; }
+    .stack-table .total-row td {
+      border-top: 2px solid var(--border);
+      border-bottom: none;
+      padding-top: 16px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .stack-table .you-row td {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 18px;
+      border-bottom: none;
+      padding-top: 6px;
+    }
+    .stack-table .you-row td:first-child { color: var(--text); }
+
+    /* ── WHO GRID ── */
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+    .who-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .who-card .who-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+    .who-card.yes .who-label { color: var(--green); }
+    .who-card.no .who-label { color: var(--red); }
+    .who-card ul li { font-size: 14px; }
+    .who-card.yes ul li::before { color: var(--green); content: '✓'; }
+    .who-card.no ul li::before { color: var(--red); content: '✕'; }
+
+    /* ── GUARANTEE ── */
+    .guarantee {
+      background: rgba(34, 197, 94, 0.05);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 20px 0;
+    }
+    .guarantee h2 { color: var(--green); font-size: 18px; margin-bottom: 10px; }
+    .guarantee p:last-child { margin-bottom: 0; }
+    .guarantee strong { color: var(--text); }
+
+    /* ── PROCESS ── */
+    .process { counter-reset: step; margin: 16px 0; }
+    .process li {
+      list-style: none;
+      position: relative;
+      padding: 6px 0 6px 40px;
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+    .process li strong { color: var(--text); }
+    .process li::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 4px;
+      width: 26px;
+      height: 26px;
+      background: var(--accent-glow);
+      color: var(--accent);
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ── OFFER / PRICE BOX ── */
+    .offer-box {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.06));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 16px;
+      padding: 32px;
+      margin: 20px 0;
+    }
+    .offer-box .amount {
+      font-size: 52px;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .offer-box .amount-strike { font-size: 17px; color: var(--text-muted); text-decoration: line-through; margin-bottom: 4px; }
+    .offer-box .amount-label { font-size: 14px; color: var(--text-muted); margin: 10px 0 20px; }
+    .offer-box .amount-label strong { color: var(--text); }
+
+    /* ── CTAs ── */
+    .cta-primary {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.1s;
+      letter-spacing: -0.01em;
+    }
+    .cta-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .cta-primary:active { transform: scale(0.99); }
+
+    .cta-secondary {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      text-decoration: none;
+      transition: border-color 0.2s, background 0.2s;
+      margin-top: 12px;
+    }
+    .cta-secondary:hover { border-color: var(--accent); background: var(--surface); }
+
+    .cta-inline {
+      background: var(--surface);
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 28px 0;
+    }
+    .cta-inline .cta-text { font-size: 15px; font-weight: 600; color: var(--text); }
+    .cta-inline .cta-text span { display: block; font-size: 13px; font-weight: 400; color: var(--text-muted); margin-top: 2px; }
+
+    .cta-small {
+      display: inline-block;
+      padding: 10px 20px;
+      background: var(--accent);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .cta-small:hover { background: var(--accent-hover); }
+
+    .cta-final {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(6, 182, 212, 0.08));
+      border: 1px solid rgba(139, 92, 246, 0.3);
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+    }
+    .cta-final .closing {
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.4;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 24px;
+    }
+    .cta-final .closing em { color: var(--accent); font-style: normal; }
+
+    /* ── FAQ ── */
+    .faq-item { border-bottom: 1px solid var(--border); padding: 18px 0; }
+    .faq-item:first-child { padding-top: 0; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .faq-a { font-size: 14px; color: var(--text-muted); line-height: 1.65; }
+    .faq-a strong { color: var(--text); }
+
+    /* ── FOOTER ── */
+    .footer { margin-top: 56px; text-align: center; font-size: 13px; color: var(--text-muted); }
+    .footer a { color: var(--accent); text-decoration: none; }
+    .fineprint { text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 14px; }
+    .fineprint strong { color: var(--text); }
+
+    @media (max-width: 520px) {
+      h1 { font-size: 32px; }
+      .offer-box .amount { font-size: 40px; }
+      .who-grid, .stat-grid { grid-template-columns: 1fr; }
+      .cta-inline { flex-direction: column; align-items: flex-start; }
+      .container { padding: 48px 16px 60px; }
+      .offer-box, .cta-final { padding: 24px 20px; }
+      .deliv-top { gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- ── HERO ── -->
+    <div class="badge">The 28-Day SaaS SEO Sprint</div>
+    <h1>You can do your SaaS's SEO with AI.<br><span class="gradient">You still need the map.</span></h1>
+    <p class="hero-sub">AI writes the pages, runs the audit, generates the schema. It will not tell you the right moves, in the right order, and it will happily ship 200 pages that never get indexed. This sprint hands you the foundation and the roadmap, built on your product, so everything you and Claude ship after it compounds. <strong>Done with you, not dumped on you. $1,499.</strong></p>
+    <p>Smart founders aren't losing to AI. They're losing to not knowing what to point it at.</p>
+
+    <div class="cred-strip">
+      Run by <strong>Jeet (@iojeet)</strong>. 8+ years in SEO. I did SEO for <strong>adidas</strong> and just left to do this full time. I took <strong>erase.bg from 0 to 2.2M monthly visitors</strong>, grew MoneyTap's organic 5x, and grew GyanApp 50x.
+    </div>
+
+    <!-- CTA #1 -->
+    <div class="cta-inline">
+      <div class="cta-text">
+        Think your SaaS deserves better than this?
+        <span>15-minute fit call. We diagnose before you pay a dollar.</span>
+      </div>
+      <!-- TODO: replace BOOKING_LINK with your real Cal.com / Calendly URL -->
+      <a href="BOOKING_LINK" class="cta-small">Book a call &rarr;</a>
+    </div>
+
+    <hr>
+
+    <!-- ── THE AI THESIS ── -->
+    <div class="eyebrow">Let's be honest</div>
+    <h2>Yes, you can do SEO with Claude. That was never the hard part.</h2>
+    <p>AI writes the content, runs the audit, generates the schema, and ships 200 pages before lunch. If you're smart, you can get genuinely far on your own. I'm not going to pretend otherwise.</p>
+    <p>So why does almost nobody win this way? Because <strong>AI does exactly what you tell it, including the wrong things, in the wrong order.</strong> It will happily help you build 200 pages that never get crawled. It can't tell you which 20 keywords are worth owning, what your cluster architecture should be, or why Google and the answer engines keep skipping you.</p>
+    <div class="truth-box">
+      <p><strong>The bottleneck was never execution. It's the roadmap.</strong></p>
+      <p>No audit, so you point your AI at the wrong fixes. No keyword map, so it writes for searches your buyers never make. No clusters, so Google sees a pile of pages instead of the category expert. No foundation, so none of it compounds.</p>
+      <p>That is the whole sprint. I hand you the foundation and the map, so everything you and Claude build after it actually compounds.</p>
+    </div>
+
+    <div class="aeo-note">
+      <strong>And Google is only half the game now.</strong> Your buyers have started asking ChatGPT, Perplexity, and Google's AI Overviews which tool to use. If those engines don't cite you, you are invisible to the exact people who are done scrolling and ready to buy. Almost nobody is optimizing for this yet. That is precisely why doing it now wins.
+    </div>
+
+    <hr>
+
+    <!-- ── CREDIBILITY ── -->
+    <div class="eyebrow">Who's running this</div>
+    <h2>I'm not an agency. I'm the person agencies wish they hired.</h2>
+    <p>I'm Jeet. I've spent <strong>8+ years doing SEO</strong> across fintech, e-commerce, and SaaS, most recently as an SEO Specialist for <strong>adidas</strong> (Emerging Markets). I just left to do this full time. This is the exact system I ran inside those companies, packaged into 28 days.</p>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-num">0 &rarr; 2.2M</div>
+        <div class="stat-label">erase.bg monthly visitors. #2 Product of the Day on Product Hunt. 204K backlinks.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5x</div>
+        <div class="stat-label">MoneyTap organic growth as Lead Organic Growth.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">50x</div>
+        <div class="stat-label">GyanApp growth from the ground up.</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">1.6M</div>
+        <div class="stat-label">views on my SEO breakdowns at @iojeet (12k+ followers and climbing).</div>
+      </div>
+    </div>
+
+    <div class="logos-label">Brands behind the results</div>
+    <div class="logos">
+      <span class="logo">adidas</span>
+      <span class="logo">erase.bg</span>
+      <span class="logo">MoneyTap</span>
+      <span class="logo">Woovly</span>
+      <span class="logo">AngelOne</span>
+      <span class="logo">GyanApp</span>
+      <span class="logo">LBB</span>
+      <span class="logo">NeoStencil</span>
+      <span class="logo">DisplayBuddy</span>
+    </div>
+
+    <p style="font-size:14px;">I also build in public. So you are not buying a recycled agency template. You are buying the playbook I use every day, run on your product, with me on the calls.</p>
+
+    <hr>
+
+    <!-- ── CASE STUDY ── -->
+    <div class="eyebrow">Case study</div>
+    <h2>DisplayBuddy: from DIY SEO to getting cited by AI.</h2>
+    <p>DisplayBuddy's founder already knew SEO. He had shipped pSEO pages and comparison pages himself. He just had no way to know if any of it was right, and a lot of it was not even getting crawled or indexed, so those pages could never rank no matter how good they were.</p>
+
+    <div class="who-grid">
+      <div class="who-card no">
+        <div class="who-label">When we started</div>
+        <ul>
+          <li>Self-built pSEO and comparison pages, no way to know what was working</li>
+          <li>Key pages silently blocked from crawling and indexing</li>
+          <li>Real effort, but no content system behind it</li>
+          <li>Invisible in AI answer engines</li>
+        </ul>
+      </div>
+      <div class="who-card yes">
+        <div class="who-label">Once I set up the systems</div>
+        <ul>
+          <li>Found and fixed the crawl and indexing issues killing his pages</li>
+          <li>Put the right content systems in place</li>
+          <li>Getting cited across AI answer engines</li>
+          <li>Impressions climbing, and still climbing</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="result-note">
+      <strong>Impressions are the leading indicator. Clicks are the next domino.</strong> The foundation is in and working. As he keeps running the system, the clicks follow. DisplayBuddy is exactly who this sprint is built for: a founder already putting in the work who just needed the foundation set up right.
+    </div>
+
+    <hr>
+
+    <!-- ── WHAT WE BUILD ── -->
+    <div class="eyebrow">How it works</div>
+    <h2>10 deliverables. 6 live calls. 28 days.</h2>
+    <p>Front-loaded on purpose. I build everything in the first two weeks, then we spend the back half implementing it together so it actually ships.</p>
+
+    <!-- PHASE 1 -->
+    <div class="phase">
+      <span class="phase-tag">Phase 1 &middot; Weeks 1&ndash;2</span>
+      <span class="phase-title">I build your entire foundation</span>
+    </div>
+    <p class="phase-lead">By the end of week 2, everything below is done and in your hands. <strong>No drip-feed, no waiting on me.</strong></p>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">Full SEO Audit</div>
+        <div class="deliv-price">Agencies: <b>$1.5k to $3k</b></div>
+      </div>
+      <div class="deliv-desc">Technical, on-page, and content, top to bottom. Every broken thing on your site ranked by what is actually costing you traffic. Not an 80-page PDF you will never open. A prioritized fix list your devs can act on.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">AEO Audit <span class="tag">AI search</span></div>
+        <div class="deliv-price">Agencies: <b>$1k to $2k</b></div>
+      </div>
+      <div class="deliv-desc">The audit almost nobody runs yet. Whether ChatGPT, Perplexity, and Google's AI Overviews cite you, and the exact reasons they don't. This is where the next decade of SaaS traffic is hiding.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">Keyword Strategy</div>
+        <div class="deliv-price">Agencies: <b>$1k to $2.5k</b></div>
+      </div>
+      <div class="deliv-desc">The keywords you can actually win, mapped to buyer intent and your funnel. Not vanity volume. A real target list tied to revenue, not traffic for traffic's sake.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">Competitor Gap Analysis</div>
+        <div class="deliv-price">Agencies: <b>$500 to $1.5k</b></div>
+      </div>
+      <div class="deliv-desc">Every keyword your competitors rank for and you don't. Their playbook reverse-engineered and handed to you, so you stop guessing what works in your category.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">Content Cluster Mindmap</div>
+        <div class="deliv-price">Agencies: <b>$1k to $2.5k</b></div>
+      </div>
+      <div class="deliv-desc">Your pillar pages and supporting clusters mapped visually. The topical-authority blueprint that makes Google treat you as the category leader instead of another SaaS blog.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">1 Money Page, Rebuilt From Scratch <span class="tag">new</span></div>
+        <div class="deliv-price">Agencies: <b>$1.5k to $4k</b></div>
+      </div>
+      <div class="deliv-desc">I rebuild one of your highest-value pages end to end: structure, copy, schema, internal links, and search intent. You walk away with a <em>gold-standard template</em> you can clone for every other page, and a clear answer to "what does a page that actually ranks look like?"</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">My Content Research + Writing Systems <span class="tag">new</span></div>
+        <div class="deliv-price">Value: <b>my actual playbooks</b></div>
+      </div>
+      <div class="deliv-desc">I hand you the exact systems I use to research what to write and to write it, the same playbooks behind erase.bg and adidas. So your team can produce content that ranks long after the sprint ends, without me.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">Internal Linking + Schema Blueprint</div>
+        <div class="deliv-price">Agencies: <b>$500 to $1.5k</b></div>
+      </div>
+      <div class="deliv-desc">The wiring that makes Google and AI engines actually understand your product. Structured data that gets you into rich results and AI citations, turning the AEO audit into something you can ship this month.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">10+ Directory + Launch-Platform Listings</div>
+        <div class="deliv-price">Agencies: <b>$500 to $1k</b></div>
+      </div>
+      <div class="deliv-desc">Real listings on the directories and launch platforms that send SaaS traffic and backlinks (think Product Hunt, G2, niche roundups). The off-site groundwork done for you, not handed to you as homework. I have done this for a #2 Product of the Day.</div>
+    </div>
+
+    <div class="deliv">
+      <div class="deliv-top">
+        <div class="deliv-name">90-Day Execution Roadmap</div>
+        <div class="deliv-price">Agencies: <b>$500 to $1.5k</b></div>
+      </div>
+      <div class="deliv-desc">Exactly what to publish and ship, in what order, for the next quarter. You leave with the foundation and the map for what to build on top of it. No "okay, now what?"</div>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div class="phase" style="margin-top: 32px;">
+      <span class="phase-tag">Phase 2 &middot; Weeks 2&ndash;3</span>
+      <span class="phase-title">I implement it with your team</span>
+    </div>
+    <p class="phase-lead">This is the part every agency skips. They send the deck and disappear. <strong>I get on calls and we ship it together.</strong></p>
+
+    <div class="calls-box">
+      <div class="calls-num"><span>6 calls.</span> 60 minutes each.</div>
+      <p><strong>Three live calls a week, across weeks 2 and 3.</strong> That is 6 hours of me, working directly on your SaaS with you and your devs.</p>
+      <p>We implement the audit fixes, build out the cluster, ship the rebuilt money page, wire up schema, and set up tracking. I review your team's work live, unblock your developers, and course-correct before you waste a sprint on the wrong thing.</p>
+      <p style="font-size:13px; color:var(--text-muted);"><strong>Week 4:</strong> you run with it. I stay on async for final review and we lock your 90-day roadmap.</p>
+    </div>
+
+    <!-- CTA #2 -->
+    <div class="cta-inline">
+      <div class="cta-text">
+        Want this foundation under your SaaS?
+        <span>Book the fit call, or pay and we kick off this week.</span>
+      </div>
+      <a href="BOOKING_LINK" class="cta-small">Book a call &rarr;</a>
+    </div>
+
+    <hr>
+
+    <!-- ── VALUE STACK ── -->
+    <div class="eyebrow">The math</div>
+    <h2>Priced like an agency, this is over $12,000.</h2>
+    <p>Here is what each piece costs when you buy it piecemeal from an agency or freelancer:</p>
+
+    <table class="stack-table">
+      <tr><td>Full SEO audit</td><td>$1,500 to $3,000</td></tr>
+      <tr><td>AEO audit</td><td>$1,000 to $2,000</td></tr>
+      <tr><td>Keyword strategy</td><td>$1,000 to $2,500</td></tr>
+      <tr><td>Competitor gap analysis</td><td>$500 to $1,500</td></tr>
+      <tr><td>Content cluster mindmap</td><td>$1,000 to $2,500</td></tr>
+      <tr><td>1 money page rebuilt from scratch</td><td>$1,500 to $4,000</td></tr>
+      <tr><td>Internal linking + schema blueprint</td><td>$500 to $1,500</td></tr>
+      <tr><td>10+ directory + launch listings</td><td>$500 to $1,000</td></tr>
+      <tr><td>90-day roadmap</td><td>$500 to $1,500</td></tr>
+      <tr><td>6 x 60-min implementation calls</td><td>$1,500 to $3,000</td></tr>
+      <tr><td>My content research + writing systems</td><td>Never sold separately</td></tr>
+      <tr class="total-row"><td>Total, the agency way</td><td>$12,000+</td></tr>
+      <tr class="you-row"><td>Your price</td><td>$1,499</td></tr>
+    </table>
+    <p style="font-size:14px;">Same deliverables. Plus 6 hours of me on calls. Plus my actual playbooks. For roughly a tenth of the price, because I just went full time and I would rather build a reputation with founders than bill agency rates to a handful of them. This price will not last.</p>
+
+    <hr>
+
+    <!-- ── WHAT YOU WALK AWAY WITH ── -->
+    <h2>What you walk away with</h2>
+    <p>Assets you keep, whether or not you ever work with me again.</p>
+    <ul class="checklist">
+      <li>A prioritized SEO fix list (not a PDF graveyard)</li>
+      <li>An AEO scorecard, your AI-search visibility measured</li>
+      <li>A keyword target map tied to revenue</li>
+      <li>A visual content cluster mindmap</li>
+      <li>One money page rebuilt from scratch as your template</li>
+      <li>My content research + writing systems</li>
+      <li>An internal-linking + schema blueprint</li>
+      <li>10+ live directory and launch-platform listings</li>
+      <li>A 90-day execution roadmap</li>
+      <li>6 hours of implementation calls with me</li>
+    </ul>
+
+    <hr>
+
+    <!-- ── WHO IT'S FOR ── -->
+    <h2>Who this is for</h2>
+    <div class="who-grid">
+      <div class="who-card yes">
+        <div class="who-label">You're in if</div>
+        <ul>
+          <li>You run an indie SaaS doing $10k+/mo and SEO has always been an afterthought</li>
+          <li>You are publishing and nothing ranks</li>
+          <li>You want a foundation you and your team can run, not a babysitter</li>
+          <li>You want AI engines recommending your product, not just a Google ranking</li>
+        </ul>
+      </div>
+      <div class="who-card no">
+        <div class="who-label">Not for you if</div>
+        <ul>
+          <li>You want a guaranteed #1 ranking in 30 days</li>
+          <li>You want someone to crank out 50 blog posts and call it strategy</li>
+          <li>You won't put yourself or your team on the calls</li>
+          <li>You are shopping purely on price</li>
+        </ul>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- ── GUARANTEE ── -->
+    <div class="guarantee">
+      <h2>My guarantee</h2>
+      <p>We start with a fit call. If I don't believe I can build you a foundation worth far more than $1,499, I will tell you on that call and we won't proceed.</p>
+      <p>And if you finish week 1 (the full audit plus strategy) and don't think it was worth what you paid, tell me and I will <strong>refund you in full. You keep the work.</strong></p>
+    </div>
+
+    <hr>
+
+    <!-- ── THE OFFER ── -->
+    <div class="eyebrow">The offer</div>
+    <h2>The 28-Day SaaS SEO Sprint</h2>
+
+    <div class="offer-box">
+      <div class="amount-strike">$12,000+ the agency way</div>
+      <div class="amount">$1,499</div>
+      <div class="amount-label"><strong>One time.</strong> 28 days. Done with you. No retainer, no lock-in.</div>
+
+      <ul class="checklist" style="margin-top: 0;">
+        <li>Full SEO audit + AEO audit</li>
+        <li>Keyword strategy + competitor gap analysis</li>
+        <li>Content cluster mindmap</li>
+        <li>1 money page rebuilt from scratch</li>
+        <li>My content research + writing systems</li>
+        <li>Internal linking + schema blueprint</li>
+        <li>10+ directory + launch-platform listings</li>
+        <li>90-day execution roadmap</li>
+        <li>6 x 60-min implementation calls with me</li>
+      </ul>
+
+      <!-- TODO: replace BOOKING_LINK with your real Cal.com / Calendly URL -->
+      <a href="BOOKING_LINK" class="cta-primary" style="margin-top: 8px;">Book your 15-min fit call &rarr;</a>
+      <!-- TODO: replace PAYMENT_LINK with your real Stripe / Razorpay / PayPal checkout URL -->
+      <a href="PAYMENT_LINK" class="cta-secondary">Already sure? Pay $1,499 and we kick off &rarr;</a>
+
+      <p class="fineprint">I take on <strong>4 sprints a month</strong>, max. The calls are real and they're me, so the slots are limited.</p>
+    </div>
+
+    <hr>
+
+    <!-- ── PROCESS ── -->
+    <h2>What happens after you book</h2>
+    <ol class="process">
+      <li><strong>15-min fit call.</strong> We make sure it's a fit. No fit, no charge.</li>
+      <li><strong>Kickoff.</strong> You give me access to your site, analytics, and Search Console. I start the audits.</li>
+      <li><strong>Weeks 1 to 2.</strong> I build all 10 deliverables and hand them over.</li>
+      <li><strong>Weeks 2 to 3.</strong> 6 live calls. We implement it together with your team.</li>
+      <li><strong>Week 4.</strong> You ship, I review, we lock your 90-day roadmap.</li>
+    </ol>
+
+    <hr>
+
+    <!-- ── FAQ ── -->
+    <h2>Straight answers</h2>
+
+    <div class="faq-item">
+      <div class="faq-q">Why pay you when I have ChatGPT and Claude?</div>
+      <div class="faq-a">Use them. They are incredible, and I build with them every day. But AI is an execution engine, not a strategist. It does what you tell it, including the wrong things in the wrong order. I give you the roadmap and the foundation so your AI does the right work, in the right sequence. Smart founders don't lose to AI. They lose to not knowing what to point it at.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Why is this $1,499 when you say it's worth $12k+?</div>
+      <div class="faq-a">Because I just left adidas to do this full time, and I would rather earn a reputation with founders than charge agency rates to a few of them. It is early pricing. It goes up.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Why not just hire an agency?</div>
+      <div class="faq-a">Agencies sell you a retainer and skip the foundation. They also will not get on 6 calls and implement with your developers. I will. You also get the person who took erase.bg to 2.2M visitors, not a junior on their third month.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">Do you guarantee rankings?</div>
+      <div class="faq-a">No. Anyone who guarantees rankings is lying. I guarantee the foundation every ranking is built on, and I stay on calls until it is shipped. See my guarantee above.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">I'm a solo dev, not a content team. Can I actually run this?</div>
+      <div class="faq-a">Yes. That is exactly what the 6 calls and my content research and writing systems are for. You leave able to do it yourself or hand it to a freelancer with confidence.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">What do you need from me?</div>
+      <div class="faq-a">Access to your site, analytics, and Search Console, and you or your team on the 6 calls. I do the building.</div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">What happens after 28 days?</div>
+      <div class="faq-a">You execute the 90-day roadmap with my systems. Want me to keep going with you? We talk retainer. No pressure, no lock-in.</div>
+    </div>
+
+    <hr>
+
+    <!-- ── FINAL CTA ── -->
+    <div class="cta-final">
+      <div class="closing">AI handed everyone the tools.<br>Almost nobody has the map. <em>Let's build yours.</em></div>
+      <!-- TODO: replace BOOKING_LINK with your real Cal.com / Calendly URL -->
+      <a href="BOOKING_LINK" class="cta-primary">Book your 15-min fit call &rarr;</a>
+      <!-- TODO: replace PAYMENT_LINK with your real Stripe / Razorpay / PayPal checkout URL -->
+      <a href="PAYMENT_LINK" class="cta-secondary">Or pay $1,499 and we kick off this week &rarr;</a>
+    </div>
+
+    <div class="footer">
+      Built by <a href="https://twitter.com/iojeet" target="_blank" rel="noopener">@iojeet</a> &middot; 8+ years in SEO &middot; ex-adidas
+    </div>
+
+  </div>
+</body>
+</html>
